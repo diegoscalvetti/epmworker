@@ -172,3 +172,5 @@ p { margin: 0 0 1rem; }
 .news-photos.n3 { grid-template-columns: 1fr 1fr 1fr; }
 .news-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%; border-radius: 8px; border: 1px solid var(--line); }
 .news-photos.n1 { max-width: 30rem; }
+.news-photos.wide { max-width: none; }
+.news-photos.wide img { aspect-ratio: auto; object-fit: contain; }

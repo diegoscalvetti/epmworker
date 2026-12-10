@@ -42,6 +42,7 @@ const projects = defineCollection({
           date: z.string(), // YYYY-MM-DD or YYYY-MM
           url: z.string().url().optional(),
           images: z.array(z.string()).default([]), // paths under /public
+          wide: z.boolean().default(false), // show images uncropped at full width (screenshots, slides)
           en: z.object({ title: z.string(), text: z.string() }),
           es: z.object({ title: z.string(), text: z.string() }),
         }),

@@ -36,6 +36,15 @@
   funder: "Concurso VRI – Avanza UC 2025"
   publications: [jnl-2025-02, cnf-2024-07, cnf-2023-03, jnl-2024-05, jnl-2020-01, jnl-2020-02, cnf-2021-05, cnf-2024-08, cnf-2024-09, cnf-2021-06, jnl-2026-03, cnf-2026-01, jnl-2021-03]
   news:
+    - date: "2026-12-10"
+      images: ["/images/news/colab/2026-12-10-o1.jpg"]
+      url: "https://www.linkedin.com/feed/update/urn:li:activity:7536771919044370433/"
+      en:
+        title: "Lecture to the University of Salford's digital transformation research group"
+        text: "A guest lecture for the Digital Technologies and Transformation Postgraduate Research Group at the University of Salford, led by Professor Mustapha Munir, on \"Human-Data Interaction as a Critical Enabler of Electronic Performance Monitoring\". As monitoring technologies spread, we need to ask how people understand, use and influence the data collected about them."
+      es:
+        title: "Clase para el grupo de investigación en transformación digital de la University of Salford"
+        text: "Clase invitada para el grupo de investigación de posgrado Digital Technologies and Transformation de la University of Salford, liderado por el profesor Mustapha Munir, sobre \"La Interacción Humano-Datos como habilitador crítico del Monitoreo Electrónico del Desempeño\". A medida que estas tecnologías se masifican, debemos preguntarnos cómo las personas entienden, usan e influyen en los datos que se recogen sobre ellas."
     - date: "2026-10-14"
       images: ["/images/news/colab/2026-10-14-o1.jpg", "/images/news/colab/2026-10-14-o2.jpg", "/images/news/colab/2026-10-14-o3.jpg", "/images/news/colab/2026-10-14-o4.jpg"]
       url: "https://www.linkedin.com/feed/update/urn:li:activity:7516116488827772928/"

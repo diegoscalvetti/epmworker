@@ -37,7 +37,8 @@
   publications: [jnl-2025-02, cnf-2024-07, cnf-2023-03, jnl-2024-05, jnl-2020-01, jnl-2020-02, cnf-2021-05, cnf-2024-08, cnf-2024-09, cnf-2021-06, jnl-2026-03, cnf-2026-01, jnl-2021-03]
   news:
     - date: "2026-12-10"
-      images: ["/images/news/colab/2026-12-10-o1.jpg"]
+      images: ["/images/news/colab/2026-12-10-o2.jpg"]
+      wide: true
       url: "https://www.linkedin.com/feed/update/urn:li:activity:7536771919044370433/"
       en:
         title: "Lecture to the University of Salford's digital transformation research group"

@@ -36,6 +36,15 @@
   funder: "Concurso VRI – Avanza UC 2025"
   publications: [jnl-2025-02, cnf-2024-07, cnf-2023-03, jnl-2024-05, jnl-2020-01, jnl-2020-02, cnf-2021-05, cnf-2024-08, cnf-2024-09, cnf-2021-06, jnl-2026-03, cnf-2026-01, jnl-2021-03]
   news:
+    - date: "2026-12-21"
+      images: ["/images/news/colab/2026-12-21-o1.jpg", "/images/news/colab/2026-12-21-o2.jpg", "/images/news/colab/2026-12-21-o3.jpg", "/images/news/colab/2026-12-21-o4.jpg"]
+      url: "https://www.linkedin.com/posts/diegocalvettipmp_muy-orgullosos-del-excelente-trabajo-de-rodrigo-ugcPost-7540770842943676416-rpbZ/"
+      en:
+        title: "UC students win first place at HACK 2026 CChC"
+        text: "Rodrigo Requena Rivera, Martín Aguilar Castro and Vicente Rosales Miranda took first place at the Chilean Chamber of Construction's HACK 2026, with a trip to Web Summit Rio 2027 as the prize. Felipe Vidal Silva and I are glad to see CoLAB 5.0 serve as a technology resource for developing innovative solutions for construction in Chile. Thanks to UC for sponsoring CoLAB 5.0 through the AVANZA UC 2025 programme."
+      es:
+        title: "Estudiantes UC ganan el primer lugar en HACK 2026 CChC"
+        text: "Rodrigo Requena Rivera, Martín Aguilar Castro y Vicente Rosales Miranda obtuvieron el primer lugar en HACK 2026 de la Cámara Chilena de la Construcción, con pasajes a la Web Summit Rio 2027 como premio. Con Felipe Vidal Silva estamos muy contentos de ver que CoLAB 5.0 sirve como recurso tecnológico para el desarrollo de soluciones innovadoras en la construcción en Chile. Gracias a la UC por patrocinar CoLAB 5.0 a través del programa AVANZA UC 2025."
     - date: "2026-12-10"
       images: ["/images/news/colab/2026-12-10-o2.jpg"]
       wide: true
